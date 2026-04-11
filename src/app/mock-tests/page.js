@@ -133,7 +133,7 @@ export default function MockTestsPage() {
                     className="mb-12"
                 >
                     <div className="flex items-center gap-4 mb-4">
-                        <div className="w-14 h-14 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-2xl flex items-center justify-center text-white text-2xl shadow-lg shadow-indigo-500/30 border border-indigo-300">
+                        <div className="w-14 h-14 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-2xl flex items-center justify-center text-white text-2xl shadow-lg shadow-teal-500/30 border border-teal-300">
                             <FaClipboardList />
                         </div>
                         <div>
@@ -219,18 +219,18 @@ export default function MockTestsPage() {
                                                     onClick={() => handleExamClick(exam)}
                                                     className="bg-white/90 backdrop-blur-md rounded-3xl border border-white hover:border-teal-100 p-6 shadow-xl shadow-teal-900/5 hover:shadow-2xl hover:shadow-teal-900/10 transition-all cursor-pointer group relative overflow-hidden"
                                                 >
-                                                    <div className="absolute top-0 right-0 w-24 h-24 bg-indigo-100/50 rounded-full blur-2xl -translate-y-8 translate-x-8 group-hover:bg-indigo-200/50 transition-colors"></div>
+                                                    <div className="absolute top-0 right-0 w-24 h-24 bg-teal-100/50 rounded-full blur-2xl -translate-y-8 translate-x-8 group-hover:bg-teal-200/50 transition-colors"></div>
 
                                                     <div className="flex items-center gap-4 mb-6 relative z-10">
-                                                        <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-indigo-50 to-purple-50 text-indigo-600 border border-indigo-100 flex items-center justify-center font-black text-2xl group-hover:scale-110 shadow-sm transition-transform">
+                                                        <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-teal-400 to-emerald-500 text-white border border-teal-100 flex items-center justify-center font-black text-2xl group-hover:scale-110 shadow-sm transition-transform">
                                                             {exam.name[0]}
                                                         </div>
                                                         <div>
-                                                            <h3 className="font-extrabold text-lg text-gray-900 group-hover:text-indigo-600 transition-colors leading-tight">{exam.name}</h3>
+                                                            <h3 className="font-extrabold text-lg text-gray-900 group-hover:text-teal-600 transition-colors leading-tight">{exam.name}</h3>
                                                             <p className="text-xs font-bold text-gray-500 uppercase tracking-wider mt-1">{exam.mockExamIds?.length || 0} Tests</p>
                                                         </div>
                                                     </div>
-                                                    <div className="flex justify-between items-center text-sm font-bold text-indigo-600 bg-indigo-50/50 px-4 py-2 rounded-xl group-hover:bg-indigo-50 transition-colors">
+                                                    <div className="flex justify-between items-center text-sm font-bold text-teal-600 bg-teal-50/50 px-4 py-2 rounded-xl group-hover:bg-teal-50 transition-colors">
                                                         <span>View Tests</span>
                                                         <span className="group-hover:translate-x-1 transition-transform"><FaArrowRight /></span>
                                                     </div>
@@ -271,7 +271,7 @@ export default function MockTestsPage() {
                                             </div>
                                             <div>
                                                 <h2 className="text-3xl font-black text-gray-900 tracking-tight">{activeExam.name}</h2>
-                                                <p className="text-indigo-600  font-bold uppercase tracking-widest text-xs mt-1">Mock Tests Series</p>
+                                                <p className="text-gray-500  font-bold uppercase tracking-widest text-xs mt-1">Mock Tests Series</p>
                                             </div>
                                         </div>
 

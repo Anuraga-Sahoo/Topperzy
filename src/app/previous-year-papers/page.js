@@ -137,7 +137,7 @@ export default function PreviousYearPapersPage() {
                     className="mb-12"
                 >
                     <div className="flex items-center gap-4 mb-4">
-                        <div className="w-14 h-14 bg-gradient-to-br from-amber-400 to-orange-500 rounded-2xl flex items-center justify-center text-white text-2xl shadow-lg shadow-amber-500/30 border border-amber-300">
+                        <div className="w-14 h-14 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-2xl flex items-center justify-center text-white text-2xl shadow-lg shadow-emerald-500/30 border border-teal-300">
                             <FaFileAlt />
                         </div>
                         <div>
@@ -192,13 +192,13 @@ export default function PreviousYearPapersPage() {
                                 >
                                     {/* Search Bar */}
                                     <div className="mb-8 relative group">
-                                        <FaSearch className="absolute left-5 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-amber-500 transition-colors" />
+                                        <FaSearch className="absolute left-5 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-teal-500 transition-colors" />
                                         <input
                                             type="text"
                                             placeholder="Search past exams..."
                                             value={searchQuery}
                                             onChange={(e) => setSearchQuery(e.target.value)}
-                                            className="w-full pl-12 pr-4 py-4 rounded-2xl border border-white focus:outline-none focus:ring-4 focus:ring-amber-500/20 bg-white/90 backdrop-blur-md shadow-lg shadow-amber-900/5 transition-all text-gray-700 font-medium placeholder-gray-400"
+                                            className="w-full pl-12 pr-4 py-4 rounded-2xl border border-white focus:outline-none focus:ring-4 focus:ring-teal-500/20 bg-white/90 backdrop-blur-md shadow-lg shadow-teal-900/5 transition-all text-gray-700 font-medium placeholder-gray-400"
                                         />
                                     </div>
 
@@ -221,20 +221,20 @@ export default function PreviousYearPapersPage() {
                                                     }}
                                                     whileHover={{ y: -6, scale: 1.02 }}
                                                     onClick={() => handleExamClick(exam)}
-                                                    className="bg-white/90 backdrop-blur-md rounded-3xl border border-white hover:border-amber-100 p-6 shadow-xl shadow-amber-900/5 hover:shadow-2xl hover:shadow-amber-900/10 transition-all cursor-pointer group relative overflow-hidden"
+                                                    className="bg-white/90 backdrop-blur-md rounded-3xl border border-white hover:border-teal-100 p-6 shadow-xl shadow-teal-900/5 hover:shadow-2xl hover:shadow-teal-900/10 transition-all cursor-pointer group relative overflow-hidden"
                                                 >
-                                                    <div className="absolute top-0 right-0 w-24 h-24 bg-amber-100/50 rounded-full blur-2xl -translate-y-8 translate-x-8 group-hover:bg-amber-200/50 transition-colors"></div>
+                                                    <div className="absolute top-0 right-0 w-24 h-24 bg-teal-100/50 rounded-full blur-2xl -translate-y-8 translate-x-8 group-hover:bg-teal-200/50 transition-colors"></div>
 
                                                     <div className="flex items-center gap-4 mb-6 relative z-10">
-                                                        <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-50 to-orange-50 text-amber-600 border border-amber-100 flex items-center justify-center font-black text-2xl group-hover:scale-110 shadow-sm transition-transform">
+                                                        <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-teal-400 to-emerald-500 text-white border border-teal-100 flex items-center justify-center font-black text-2xl group-hover:scale-110 shadow-sm transition-transform">
                                                             {exam.name[0]}
                                                         </div>
                                                         <div>
-                                                            <h3 className="font-extrabold text-lg text-gray-900 group-hover:text-amber-600 transition-colors leading-tight">{exam.name}</h3>
+                                                            <h3 className="font-extrabold text-lg text-gray-900 group-hover:text-emerald-600 transition-colors leading-tight">{exam.name}</h3>
                                                             <p className="text-xs font-bold text-gray-500 uppercase tracking-wider mt-1">{exam.previousYearExamsIds?.length || 0} Papers</p>
                                                         </div>
                                                     </div>
-                                                    <div className="flex justify-between items-center text-sm font-bold text-amber-600 bg-amber-50/50 px-4 py-2 rounded-xl group-hover:bg-amber-50 transition-colors">
+                                                    <div className="flex justify-between items-center text-sm font-bold text-emerald-700 bg-emerald-50/50 px-4 py-2 rounded-xl group-hover:bg-emerald-50 transition-colors">
                                                         <span>View Papers</span>
                                                         <span className="group-hover:translate-x-1 transition-transform"><FaArrowRight /></span>
                                                     </div>
@@ -270,22 +270,22 @@ export default function PreviousYearPapersPage() {
                                         <div className="absolute top-0 right-0 w-64 h-64 bg-amber-50/50 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4 pointer-events-none"></div>
 
                                         <div className="flex items-center gap-5 mb-10 pb-8 border-b border-gray-50 relative z-10">
-                                            <div className="w-20 h-20 rounded-3xl bg-gradient-to-br from-amber-400 to-orange-500 text-white flex items-center justify-center font-black text-4xl shadow-lg border-2 border-white">
+                                            <div className="w-20 h-20 rounded-3xl bg-gradient-to-br from-teal-400 to-emerald-500 text-white flex items-center justify-center font-black text-4xl shadow-lg border-2 border-white">
                                                 {activeExam.name[0]}
                                             </div>
                                             <div>
                                                 <h2 className="text-3xl font-black text-gray-900 tracking-tight">{activeExam.name}</h2>
-                                                <p className="text-amber-600 font-bold uppercase tracking-widest text-xs mt-1">Previous Year Question Papers</p>
+                                                <p className="text-gray-500 font-bold uppercase tracking-widest text-xs mt-1">Previous Year Question Papers</p>
                                             </div>
                                         </div>
 
                                         {loadingPapers ? (
                                             <div className="text-center py-20 flex flex-col items-center justify-center">
                                                 <div className="relative mb-4">
-                                                    <div className="w-12 h-12 border-4 border-amber-200 rounded-full animate-ping absolute opacity-50"></div>
-                                                    <div className="w-12 h-12 border-4 border-amber-500 border-t-transparent rounded-full animate-spin relative z-10"></div>
+                                                    <div className="w-12 h-12 border-4 border-teal-200 rounded-full animate-ping absolute opacity-50"></div>
+                                                    <div className="w-12 h-12 border-4 border-teal-500 border-t-transparent rounded-full animate-spin relative z-10"></div>
                                                 </div>
-                                                <p className="text-amber-700 font-bold">Loading Past Papers...</p>
+                                                <p className="text-teal-700 font-bold">Loading Past Papers...</p>
                                             </div>
                                         ) : activeExam.previousYearExamsIds && activeExam.previousYearExamsIds.length > 0 ? (
                                             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 relative z-10">
@@ -314,14 +314,14 @@ export default function PreviousYearPapersPage() {
                                                         animate={{ opacity: 1, y: 0 }}
                                                         transition={{ delay: idx * 0.05 }}
                                                         key={paper._id || paper}
-                                                        className="border border-gray-100 rounded-2xl p-6 hover:border-amber-300 hover:shadow-lg transition-all group bg-gradient-to-b from-white to-gray-50/50 relative overflow-hidden flex flex-col h-full"
+                                                        className="border border-gray-100 rounded-2xl p-6 hover:border-teal-300 hover:shadow-lg transition-all group bg-gradient-to-b from-white to-gray-50/50 relative overflow-hidden flex flex-col h-full"
                                                     >
                                                         {/* Ticket stub dash */}
                                                         <div className="absolute -left-2 top-1/2 w-4 h-4 bg-[#f8fafc] rounded-full border-r border-gray-100 -translate-y-1/2"></div>
                                                         <div className="absolute -right-2 top-1/2 w-4 h-4 bg-[#f8fafc] rounded-full border-l border-gray-100 -translate-y-1/2"></div>
 
                                                         <div className="flex flex-row flex-wrap items-center gap-2 mb-4 w-full">
-                                                            <span className="text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full bg-amber-50 text-amber-700 border border-amber-100 flex items-center gap-1">
+                                                            <span className="text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full bg-teal-50 text-teal-700 border border-teal-100 flex items-center gap-1">
                                                                 {paper.year || "Past Paper"}
                                                             </span>
                                                             <span className="text-[10px] md:text-xs font-bold px-2 py-1 rounded-full bg-teal-50 text-teal-700 border border-teal-100 flex items-center gap-1">
