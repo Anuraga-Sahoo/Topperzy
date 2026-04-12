@@ -107,9 +107,9 @@ export default function ContactPage() {
                                         </h4>
 
                                         <p className="text-gray-500 text-xs sm:text-sm leading-relaxed">
-                                            123 Education Hub, Sector 42
+                                            Karnataka
                                             <br />
-                                            New Delhi, India 110001
+                                            Bangalore , 560037
                                         </p>
                                     </div>
                                 </div>
@@ -125,7 +125,7 @@ export default function ContactPage() {
                                         </h4>
 
                                         <p className="text-gray-500 text-xs sm:text-sm leading-relaxed">
-                                            +91 98765 43210
+                                            +91 9853273137
                                             <br />
                                             Mon-Fri, 9am - 6pm
                                         </p>
@@ -137,7 +137,7 @@ export default function ContactPage() {
                                         <FaEnvelope size={16} />
                                     </div>
 
-                                    <div>
+                                    {/* <div>
                                         <h4 className="font-bold text-gray-900 mb-1">
                                             Email Address
                                         </h4>
@@ -147,7 +147,7 @@ export default function ContactPage() {
                                             <br />
                                             info@ekitab.com
                                         </p>
-                                    </div>
+                                    </div> */}
                                 </div>
                             </div>
 

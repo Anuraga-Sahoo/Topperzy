@@ -10,6 +10,7 @@ import {
   FaClipboardList,
   FaThLarge,
   FaUser,
+  FaHome,
 } from "react-icons/fa";
 
 export default function Sidebar() {
@@ -27,10 +28,11 @@ export default function Sidebar() {
   if (!session || pathname?.startsWith("/test/")) return null;
 
   const links = [
+    { name: "Home", href: "/", icon: <FaHome /> },
     { name: "Dashboard", href: "/dashboard", icon: <FaThLarge /> },
     { name: "Practice Tests", href: "/exams", icon: <FaPencilAlt /> },
     {
-      name: "Previous Year Papers",
+      name: "PYQ Papers",
       href: "/previous-year-papers",
       icon: <FaBook />,
     },
@@ -48,7 +50,7 @@ export default function Sidebar() {
         <nav className="space-y-1.5 flex-1">
           {links.map((link) => {
             // ✅ Active detection improved
-            const isActive = pathname.startsWith(link.href);
+            const isActive = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
 
             return (
               <Link

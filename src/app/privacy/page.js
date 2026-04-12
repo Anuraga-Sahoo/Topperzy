@@ -3,8 +3,8 @@ import Link from 'next/link';
 import { FaShieldAlt } from 'react-icons/fa';
 
 export const metadata = {
-    title: 'Privacy Policy | Ekitab',
-    description: 'Privacy Policy for Ekitab exam preparation platform.',
+    title: 'Privacy Policy | Topperzy',
+    description: 'Privacy Policy for Topperzy exam preparation platform.',
 };
 
 export default function PrivacyPolicyPage() {
@@ -29,13 +29,13 @@ export default function PrivacyPolicyPage() {
                 <div className="bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-gray-100 prose prose-lg prose-blue max-w-none text-gray-600">
                     
                     <p className="lead text-xl text-gray-700 font-medium mb-8">
-                        At Ekitab, we take your privacy seriously. This Privacy Policy outlines the types of personal information we receive and collect when you use our platform, as well as some of the steps we take to safeguard information.
+                        At Topperzy, we take your privacy seriously. This Privacy Policy outlines the types of personal information we receive and collect when you use our platform, as well as some of the steps we take to safeguard information.
                     </p>
 
                     <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4 border-b pb-2">1. Information We Collect</h2>
-                    <p>We collect information to provide better services to all our users. The information Ekitab collects, and how that information is used, depends on how you use our services.</p>
+                    <p>We collect information to provide better services to all our users. The information Topperzy collects, and how that information is used, depends on how you use our services.</p>
                     <ul className="list-disc pl-6 space-y-2 mb-6">
-                        <li><strong>Account Information:</strong> When you create a Ekitab account, you provide us with personal information that includes your name and a password. You can also choose to add a phone number or payment information to your account.</li>
+                        <li><strong>Account Information:</strong> When you create a Topperzy account, you provide us with personal information that includes your name and a password. You can also choose to add a phone number or payment information to your account.</li>
                         <li><strong>Usage Data:</strong> We collect info about your mock test attempts, scores, and time spent on questions to provide you with detailed analytics and personalized recommendations.</li>
                         <li><strong>Device Information:</strong> We may collect device-specific information (such as your hardware model, operating system version, and unique device identifiers).</li>
                     </ul>
@@ -49,17 +49,17 @@ export default function PrivacyPolicyPage() {
                     </ul>
 
                     <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4 border-b pb-2">3. Information Security</h2>
-                    <p>We work hard to protect Ekitab and our users from unauthorized access to or unauthorized alteration, disclosure or destruction of information we hold. In particular:</p>
+                    <p>We work hard to protect Topperzy and our users from unauthorized access to or unauthorized alteration, disclosure or destruction of information we hold. In particular:</p>
                     <ul className="list-disc pl-6 space-y-2 mb-6">
                         <li>We use encryption (like TLS/SSL) to keep your data private while in transit.</li>
                         <li>We review our information collection, storage, and processing practices, including physical security measures, to prevent unauthorized access to our systems.</li>
-                        <li>We restrict access to personal information to Ekitab employees and contractors who need that information in order to process it.</li>
+                        <li>We restrict access to personal information to Topperzy employees and contractors who need that information in order to process it.</li>
                     </ul>
 
                     <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4 border-b pb-2">4. Sharing Your Information</h2>
-                    <p>We do not share your personal information with companies, organizations, or individuals outside of Ekitab except in the following cases:</p>
+                    <p>We do not share your personal information with companies, organizations, or individuals outside of Topperzy except in the following cases:</p>
                     <ul className="list-disc pl-6 space-y-2 mb-6">
-                        <li><strong>With your consent:</strong> We'll share personal information outside of Ekitab when we have your consent.</li>
+                        <li><strong>With your consent:</strong> We'll share personal information outside of Topperzy when we have your consent.</li>
                         <li><strong>For external processing:</strong> We provide personal information to our affiliates or other trusted businesses or persons to process it for us, based on our instructions and in compliance with our Privacy Policy and any other appropriate confidentiality and security measures.</li>
                         <li><strong>For legal reasons:</strong> We will share personal information if we have a good-faith belief that access, use, preservation, or disclosure of the information is reasonably necessary to meet any applicable law, regulation, legal process, or enforceable governmental request.</li>
                     </ul>

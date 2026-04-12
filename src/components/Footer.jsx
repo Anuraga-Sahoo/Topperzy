@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { FaFacebook, FaTwitter, FaInstagram, FaLinkedin, FaEnvelope, FaMapMarkerAlt, FaPhone } from 'react-icons/fa';
+import { FaFacebook, FaTwitter, FaInstagram, FaLinkedin, FaEnvelope, FaMapMarkerAlt, FaPhone, FaYoutube } from 'react-icons/fa';
 
 export default function Footer() {
     return (
@@ -18,10 +18,10 @@ export default function Footer() {
                             Empowering students across India with premium mock tests, previous year papers, and comprehensive exam preparation tools. Master your exams today.
                         </p>
                         <div className="flex gap-4">
-                            <a href="#" className="text-gray-400 hover:text-white transition-colors"><FaFacebook size={20} /></a>
-                            <a href="#" className="text-gray-400 hover:text-white transition-colors"><FaTwitter size={20} /></a>
-                            <a href="#" className="text-gray-400 hover:text-white transition-colors"><FaInstagram size={20} /></a>
-                            <a href="#" className="text-gray-400 hover:text-white transition-colors"><FaLinkedin size={20} /></a>
+                            <a href="https://www.youtube.com/@topperzy" className="text-gray-400 hover:text-white transition-colors"><FaYoutube size={20} /></a>
+                            {/* <a href="#" className="text-gray-400 hover:text-white transition-colors"><FaTwitter size={20} /></a> */}
+                            <a href="https://www.instagram.com/topperzy/" className="text-gray-400 hover:text-white transition-colors"><FaInstagram size={20} /></a>
+                            {/* <a href="#" className="text-gray-400 hover:text-white transition-colors"><FaLinkedin size={20} /></a> */}
                         </div>
                     </div>
 
@@ -60,10 +60,10 @@ export default function Footer() {
                                 <FaPhone className="flex-shrink-0 text-blue-400" />
                                 <span>+91 9853273137</span>
                             </li>
-                            <li className="flex items-center gap-3 text-gray-400 text-sm">
+                            {/* <li className="flex items-center gap-3 text-gray-400 text-sm">
                                 <FaEnvelope className="flex-shrink-0 text-blue-400" />
                                 <span>support@topperzy.com</span>
-                            </li>
+                            </li> */}
                         </ul>
                     </div>
 
