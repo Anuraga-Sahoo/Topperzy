@@ -93,7 +93,7 @@ export default function DashboardPage() {
                     <div className="flex justify-between items-start relative z-10">
                         <div>
                             <p className="text-[10px] sm:text-xs font-bold text-gray-500 mb-1">
-                                Mock Tests
+                                Today’s Attempts
                             </p>
 
                             <h3 className="text-3xl sm:text-4xl md:text-5xl font-black text-gray-900">
