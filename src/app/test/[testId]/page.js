@@ -470,8 +470,11 @@ export default function TestPage() {
 
                 {/* Question Palette (Sideboard) */}
                 <aside className={`
-                    fixed inset-0 top-[60px] z-20 bg-white transform transition-transform duration-300 ease-in-out
-                    lg:static lg:transform-none lg:w-80 lg:border-l lg:border-gray-200 lg:flex lg:flex-col
+                    fixed inset-0 
+top-[120px] sm:top-[130px] lg:top-[60px]
+h-[calc(100vh-120px)] sm:h-[calc(100vh-130px)] lg:h-auto
+z-20 bg-white transform transition-transform duration-300 ease-in-out
+lg:static lg:transform-none lg:w-80 lg:border-l lg:border-gray-200 lg:flex lg:flex-col
                     ${showPalette ? 'translate-x-0' : 'translate-x-full lg:translate-x-0'}
                 `}>
                     <div className="p-4 border-b border-gray-100 bg-gray-50/50 flex justify-between items-center">
@@ -505,14 +508,14 @@ export default function TestPage() {
                         <hr className="border-gray-200" />
                     </div>
 
-                    <div className="p-4 flex-1 overflow-y-auto custom-scrollbar">
+                    <div className="p-4 h-[calc(100vh-180px)] lg:h-auto flex-1 overflow-y-auto custom-scrollbar" >
                         {sections.map(section => (
-                            <div key={section.id} className="mb-8">
+                            <div key={section.id} className="mb-8 " >
                                 <h4 className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-3 px-1 flex items-center justify-between">
                                     {section.name}
                                     <span className="bg-gray-100 text-gray-600 px-2 py-0.5 rounded-full">{section.count}</span>
                                 </h4>
-                                <div className="grid grid-cols-5 gap-2.5">
+                                <div className="grid grid-cols-5 gap-2.5 ">
                                     {flattenedQuestions
                                         .map((q, rawIdx) => ({ ...q, rawIdx }))
                                         .slice(section.startIndex, section.endIndex + 1)

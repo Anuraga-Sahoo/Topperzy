@@ -45,6 +45,8 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
+      
+
       {/* --- Ambient Effects & Premium Grid Background --- */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:40px_40px] -z-20"></div>
       <div className="absolute top-0 w-full h-96 bg-gradient-to-b from-teal-50/80 to-transparent -z-10"></div>

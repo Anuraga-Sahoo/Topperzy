@@ -66,6 +66,10 @@ export default function Navbar() {
             {/* Mobile Menu Overlay */}
             {isOpen && (
                 <div className="md:hidden absolute top-full left-0 w-full bg-white/95 backdrop-blur-xl border-b border-gray-100 p-4 shadow-2xl flex flex-col gap-2 max-h-[calc(100vh-60px)] overflow-y-auto custom-scrollbar">
+                    <Link href="/" className="flex items-center gap-4 p-3 rounded-2xl hover:bg-teal-50 group transition-colors" onClick={() => setIsOpen(false)}>
+                        <div className="w-10 h-10 shrink-0 rounded-xl bg-gray-50 flex items-center justify-center group-hover:bg-white group-hover:shadow-sm transition-all text-gray-400 group-hover:text-teal-500"><FaHome /></div>
+                        <span className="font-bold text-gray-700 group-hover:text-gray-900">Home</span>
+                    </Link>
                     <Link href="/dashboard" className="flex items-center gap-4 p-3 rounded-2xl hover:bg-teal-50 group transition-colors" onClick={() => setIsOpen(false)}>
                         <div className="w-10 h-10 shrink-0 rounded-xl bg-gray-50 flex items-center justify-center group-hover:bg-white group-hover:shadow-sm transition-all text-gray-400 group-hover:text-teal-500"><FaThLarge /></div>
                         <span className="font-bold text-gray-700 group-hover:text-gray-900">Dashboard</span>
