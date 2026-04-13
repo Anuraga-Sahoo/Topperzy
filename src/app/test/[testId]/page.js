@@ -473,6 +473,7 @@ export default function TestPage() {
                     fixed inset-0 
 top-[120px] sm:top-[130px] lg:top-[60px]
 h-[calc(100vh-120px)] sm:h-[calc(100vh-130px)] lg:h-auto
+flex flex-col
 z-20 bg-white transform transition-transform duration-300 ease-in-out
 lg:static lg:transform-none lg:w-80 lg:border-l lg:border-gray-200 lg:flex lg:flex-col
                     ${showPalette ? 'translate-x-0' : 'translate-x-full lg:translate-x-0'}
@@ -508,7 +509,7 @@ lg:static lg:transform-none lg:w-80 lg:border-l lg:border-gray-200 lg:flex lg:fl
                         <hr className="border-gray-200" />
                     </div>
 
-                    <div className="p-4 h-[calc(100vh-180px)] lg:h-auto flex-1 overflow-y-auto custom-scrollbar" >
+                    <div className="p-4 flex-1 min-h-0 overflow-y-auto custom-scrollbar" >
                         {sections.map(section => (
                             <div key={section.id} className="mb-8 " >
                                 <h4 className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-3 px-1 flex items-center justify-between">
