@@ -3,8 +3,78 @@ import Image from 'next/image';
 import { FaGraduationCap, FaTrophy, FaUsers, FaLaptopCode } from 'react-icons/fa';
 
 export const metadata = {
-    title: 'About Us | Topperzy',
-    description: 'Learn about our mission to empower students with premium exam preparation tools.',
+  title: {
+    default: "About Topperzy | Smart Exam Preparation Platform for Students",
+    template: "%s | Topperzy"
+  },
+
+  description:
+    "Learn about Topperzy’s mission to help students succeed through smart practice tests, structured learning, performance analytics, and affordable exam preparation tools.",
+
+  keywords: [
+    "Topperzy",
+    "about Topperzy",
+    "online exam preparation",
+    "practice test platform",
+    "mock tests for students",
+    "competitive exam preparation India",
+    "student learning platform",
+    "AI practice test platform",
+    "study tools for students",
+    "MCQ practice website"
+  ],
+
+  authors: [{ name: "Topperzy Team" }],
+  creator: "Topperzy",
+  publisher: "Topperzy",
+
+  metadataBase: new URL("https://topperzy.com"),
+
+  alternates: {
+    canonical: "/about"
+  },
+
+  openGraph: {
+    title: "About Topperzy | Smart Learning for Future Toppers",
+    description:
+      "Discover how Topperzy helps students prepare smarter with structured mock tests, analytics, and performance insights.",
+    url: "https://topperzy.com/about",
+    siteName: "Topperzy",
+    images: [
+      {
+        url: "/thumbnail.png",
+        width: 1200,
+        height: 630,
+        alt: "Topperzy Exam Preparation Platform"
+      }
+    ],
+    locale: "en_IN",
+    type: "website"
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "About Topperzy | Smart Exam Preparation Platform",
+    description:
+      "Learn how Topperzy helps students crack exams with smart mock tests and performance analytics.",
+    images: ["/thumbnail.png"]
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    nocache: false,
+    googleBot: {
+      index: true,
+      follow: true,
+      noimageindex: false,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1
+    }
+  },
+
+  category: "education"
 };
 
 export default function AboutPage() {

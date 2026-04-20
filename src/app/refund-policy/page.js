@@ -3,8 +3,68 @@ import Link from 'next/link';
 import { FaShieldAlt, FaExclamationTriangle, FaEnvelope } from 'react-icons/fa';
 
 export const metadata = {
-    title: 'Refund Policy - Topperzy',
-    description: 'Read the refund and cancellation policy for Topperzy premium subscriptions and digital products.',
+  title: {
+    default: "Refund Policy | Topperzy Subscription & Cancellation Terms",
+    template: "%s | Topperzy"
+  },
+
+  description:
+    "Read Topperzy’s refund and cancellation policy for premium subscriptions, mock tests, and digital exam preparation products. Learn about eligibility, timelines, and payment terms.",
+
+  keywords: [
+    "Topperzy refund policy",
+    "Topperzy cancellation policy",
+    "Topperzy subscription refund",
+    "mock test refund policy India",
+    "exam preparation subscription refund",
+    "digital product refund policy education platform"
+  ],
+
+  metadataBase: new URL("https://topperzy.com"),
+
+  alternates: {
+    canonical: "/refund-policy"
+  },
+
+  openGraph: {
+    title: "Refund Policy | Topperzy Subscription Terms",
+    description:
+      "Understand Topperzy’s refund eligibility, cancellation conditions, and policies for digital exam preparation subscriptions.",
+    url: "https://topperzy.com/refund-policy",
+    siteName: "Topperzy",
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: "/thumbnail.png",
+        width: 1200,
+        height: 630,
+        alt: "Topperzy Refund Policy"
+      }
+    ]
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Topperzy Refund Policy",
+    description:
+      "Read the refund and cancellation terms for Topperzy premium exam preparation subscriptions.",
+    images: ["/thumbnail.png"]
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+
+  category: "education"
 };
 
 export default function RefundPolicyPage() {

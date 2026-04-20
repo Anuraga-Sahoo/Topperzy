@@ -3,8 +3,68 @@ import Link from 'next/link';
 import { FaShieldAlt } from 'react-icons/fa';
 
 export const metadata = {
-    title: 'Privacy Policy | Topperzy',
-    description: 'Privacy Policy for Topperzy exam preparation platform.',
+  title: {
+    default: "Privacy Policy | Topperzy Data Protection & Student Privacy",
+    template: "%s | Topperzy"
+  },
+
+  description:
+    "Read Topperzy’s Privacy Policy to understand how we collect, use, and protect student data, account information, and exam preparation activity securely on our platform.",
+
+  keywords: [
+    "Topperzy privacy policy",
+    "student data protection policy",
+    "Topperzy data usage policy",
+    "exam preparation platform privacy policy",
+    "mock test platform privacy India",
+    "education platform data security policy"
+  ],
+
+  metadataBase: new URL("https://topperzy.com"),
+
+  alternates: {
+    canonical: "/privacy"
+  },
+
+  openGraph: {
+    title: "Privacy Policy | Topperzy Student Data Protection",
+    description:
+      "Learn how Topperzy protects student data, manages account information, and ensures privacy across its exam preparation platform.",
+    url: "https://topperzy.com/privacy",
+    siteName: "Topperzy",
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: "/thumbnail.png",
+        width: 1200,
+        height: 630,
+        alt: "Topperzy Privacy Policy"
+      }
+    ]
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Topperzy Privacy Policy",
+    description:
+      "Understand how Topperzy secures student information and protects privacy across its learning platform.",
+    images: ["/thumbnail.png"]
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+
+  category: "education"
 };
 
 export default function PrivacyPolicyPage() {

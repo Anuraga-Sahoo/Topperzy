@@ -3,8 +3,68 @@ import Link from 'next/link';
 import { FaFileContract } from 'react-icons/fa';
 
 export const metadata = {
-    title: 'Terms and Conditions | Topperzy',
-    description: 'Terms and Conditions of use for the Topperzy platform.',
+  title: {
+    default: "Terms and Conditions | Topperzy Platform Usage Policy",
+    template: "%s | Topperzy"
+  },
+
+  description:
+    "Read the official Terms and Conditions for using the Topperzy exam preparation platform, including policies on subscriptions, mock tests, student usage guidelines, and service rules.",
+
+  keywords: [
+    "Topperzy terms and conditions",
+    "Topperzy usage policy",
+    "Topperzy platform rules",
+    "exam preparation platform terms",
+    "mock test platform policy",
+    "student platform legal terms India"
+  ],
+
+  metadataBase: new URL("https://topperzy.com"),
+
+  alternates: {
+    canonical: "/terms"
+  },
+
+  openGraph: {
+    title: "Terms and Conditions | Topperzy Platform Policies",
+    description:
+      "Review the Terms and Conditions governing the use of Topperzy’s mock tests, PYQs, subscriptions, and student learning tools.",
+    url: "https://topperzy.com/terms",
+    siteName: "Topperzy",
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: "/thumbnail.png",
+        width: 1200,
+        height: 630,
+        alt: "Topperzy Terms and Conditions"
+      }
+    ]
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Topperzy Terms and Conditions",
+    description:
+      "Read the official usage policies and service terms for the Topperzy exam preparation platform.",
+    images: ["/thumbnail.png"]
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+
+  category: "education"
 };
 
 export default function TermsPage() {
