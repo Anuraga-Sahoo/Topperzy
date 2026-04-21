@@ -14,44 +14,88 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || 'https://www.topperzy.com'),
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_BASE_URL || "https://www.topperzy.com"
+  ),
+
+  applicationName: "Topperzy",
+
   title: {
-    default: "Topperzy - Master Your Exams",
-    template: "%s | Topperzy"
+    default: "Topperzy – NEET, JEE & Government Exam Mock Tests Platform",
+    template: "%s | Topperzy",
   },
-  description: "Advanced Mock tests, PYQs, and practice quizzes for NEET, JEE, and Government Exams.",
+
+  description:
+    "Prepare smarter with Topperzy. Practice NEET, JEE & Government exam mock tests, PYQs, chapter-wise quizzes, performance analytics, and real exam-level test series.",
+
+  keywords: [
+    "Topperzy",
+    "NEET mock tests",
+    "JEE mock tests",
+    "Government exam preparation",
+    "online test series India",
+    "previous year questions NEET",
+    "previous year questions JEE",
+    "chapter wise quizzes",
+    "competitive exam practice platform",
+    "mock test platform India"
+  ],
+
+  authors: [{ name: "Topperzy Team" }],
+  creator: "Topperzy",
+  publisher: "Topperzy",
+
+  alternates: {
+    canonical: "https://www.topperzy.com",
+  },
+
+  referrer: "origin-when-cross-origin",
+
   openGraph: {
-    title: "Topperzy - Premium Exam Preparation",
-    description: "Access premium test series and comprehensive practice mock tests seamlessly.",
-    url: 'https://www.topperzy.com',
-    siteName: 'Topperzy',
+    title: "Topperzy – Premium Mock Tests for NEET, JEE & Govt Exams",
+    description:
+      "Access real exam-level mock tests, PYQs, smart analytics & chapter-wise practice designed for NEET, JEE & Government exams.",
+    url: "https://www.topperzy.com",
+    siteName: "Topperzy",
+    locale: "en_IN",
+    type: "website",
+
     images: [
       {
-        url: '/thumbnail.png',
+        url: "/thumbnail.png",
         width: 1200,
         height: 630,
-        alt: 'Topperzy Exam Platform Preview Image',
+        alt: "Topperzy Online Mock Test Platform",
       },
     ],
-    locale: 'en_IN',
-    type: 'website',
   },
+
   twitter: {
-    card: 'summary_large_image',
-    title: 'Topperzy - Master Your Exams',
-    description: 'Advanced Mock tests, PYQs, and practice quizzes.',
-    images: ['/thumbnail.png'],
+    card: "summary_large_image",
+    title: "Topperzy – Master Your Exams with Smart Practice",
+    description:
+      "Practice NEET, JEE & Government exam mock tests with analytics and PYQs.",
+    creator: "@topperzy",
+    images: ["/thumbnail.png"],
   },
+
   robots: {
     index: true,
     follow: true,
+
     googleBot: {
       index: true,
       follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
     },
+  },
+
+  category: "education",
+
+  verification: {
+    google: "google-site-verification-code",
   },
 };
 

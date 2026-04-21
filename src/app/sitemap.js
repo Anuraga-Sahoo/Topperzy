@@ -9,6 +9,8 @@ export default async function sitemap() {
         '',
         '/pricing',
         '/exams',
+        '/mock-tests',
+        '/previous-year-papers',
         '/login',
         '/register',
         '/contact',
