@@ -89,6 +89,52 @@ export default function Navbar() {
           >
             Topperzy
           </Link>
+{/* DESKTOP NAV LINKS (only when NOT logged in) */}
+{!session && (
+
+  <div className="hidden lg:flex items-center gap-2 bg-white/60 backdrop-blur-md border border-gray-100 rounded-full px-2 py-1 shadow-sm">
+
+    {[
+      { name: "Home", href: "/" },
+      { name: "PYQs", href: "/previous-year-papers" },
+      { name: "Mock Tests", href: "/mock-tests" },
+      { name: "Practice Tests", href: "/exams" },
+      {name: "Pricing", href: "/pricing"}
+    ].map((link) => {
+
+      const isActive =
+        link.href === "/"
+          ? pathname === "/"
+          : pathname.startsWith(link.href);
+
+      return (
+
+        <Link
+          key={link.name}
+          href={link.href}
+          className={`
+            relative
+            px-4 py-2
+            rounded-full
+            text-sm font-semibold
+            transition-all duration-300
+            ${
+              isActive
+                ? "bg-gradient-to-r from-teal-600 via-emerald-500 to-teal-400 text-white shadow-md"
+                : "text-gray-600 hover:bg-gray-100 hover:text-teal-600"
+            }
+          `}
+        >
+          {link.name}
+        </Link>
+
+      );
+
+    })}
+
+  </div>
+
+)}
 
           {session ? (
 
