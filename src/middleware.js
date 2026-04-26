@@ -8,11 +8,11 @@ export default withAuth({
 
 export const config = {
     matcher: [
-        // "/dashboard/:path*",
-        // "/exams/:path+",
-        // "/mock-tests/:path+",
-        // "/test/:path*",
-        // "/previous-year-papers/:path+",
-        // "/profile/:path*"
+        "/dashboard/:path*",
+        "/exams/:path+",
+        "/mock-tests/:path+",
+        "/test/:path*",
+        "/previous-year-papers/:path+",
+        "/profile/:path*"
     ]
 };
