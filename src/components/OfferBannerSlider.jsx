@@ -9,19 +9,19 @@ export default function OfferBannerSlider() {
   const slides = [
     {
       id: 1,
-      image: "/offers/offer1.png",
+      image: "/offers/offers1.png",
       link: "/pricing",
     },
     {
       id: 2,
-      image: "/offers/offer2.png",
+      image: "/offers/offers2.png",
       link: "/mock-tests",
     },
-    {
-      id: 3,
-      image: "/offers/offer3.png",
-      link: "/exams",
-    },
+    // {
+    //   id: 3,
+    //   image: "/offers/offer3.png",
+    //   link: "/exams",
+    // },
   ];
 
   const [current, setCurrent] = useState(0);
@@ -63,18 +63,18 @@ export default function OfferBannerSlider() {
                 : "opacity-0"
             }`}
           >
-            <div className="relative w-full h-[100px] sm:h-[180px] md:h-[240px] lg:h-[200px]">
+            <div className="relative w-full aspect-[16/5] max-w-[1600px] mx-auto flex items-center justify-center">
 
-              <Image
-                src={slide.image}
-                alt="Topperzy Offer Banner"
-                fill
-                priority
-                sizes="(max-width: 640px) 100vw, (max-width: 768px) 100vw, (max-width: 1024px) 100vw, 1280px"
-                className="object-contain sm:object-cover rounded-2xl "
-              />
+  <Image
+    src={slide.image}
+    alt="Topperzy Offer Banner"
+    fill
+    priority
+    sizes="100vw"
+    className="object-contain rounded-2xl"
+  />
 
-            </div>
+</div>
           </Link>
         ))}
 
