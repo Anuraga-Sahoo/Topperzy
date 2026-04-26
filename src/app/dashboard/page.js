@@ -10,6 +10,8 @@ import {
     FaTrash
 } from 'react-icons/fa';
 import ActivityHeatmap from '@/components/ActivityHeatmap';
+import TopperzyProBanner from '@/components/TopperzyProBanner';
+
 
 export default function DashboardPage() {
     const { data: session } = useSession();
@@ -60,7 +62,7 @@ export default function DashboardPage() {
         );
 
     return (
-        <div className="container mx-auto px-4 sm:px-6 md:px-8 py-4 sm:py-6 md:py-8 max-w-7xl overflow-x-hidden">
+        <div className="container mx-auto px-4 pb-20 md:pb-0  sm:px-6 md:px-8 py-4 sm:py-6 md:py-8 max-w-7xl overflow-x-hidden">
             {/* Header */}
             <div className="mb-6 sm:mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
                 <div className="max-w-full">
@@ -150,6 +152,13 @@ export default function DashboardPage() {
                 </div>
             </div>
 
+
+            {/* Pro Banner flask card */}
+            <div className="relative w-full mb-8 sm:mb-10 md:mb-12 px-1 sm:px-2 md:px-0">                
+            {/* banner */}
+                <TopperzyProBanner />
+            </div>
+            
             {/* Activity Heatmap */}
             {session?.user?.id && (
                 <div className="mb-10 sm:mb-12">
@@ -175,7 +184,7 @@ export default function DashboardPage() {
                 {attempts.length > 0 ? (
                     <div className="bg-white rounded-2xl sm:rounded-3xl shadow-xl shadow-gray-200/40 border border-gray-100 overflow-hidden w-full">
                         <div className="overflow-x-auto custom-scrollbar w-full pb-2">
-                            <table className="w-full text-left text-xs sm:text-sm border-collapse min-w-[600px]">
+                        <table className="w-full text-left text-xs sm:text-sm border-collapse min-w-[600px]">
                                 <thead className="bg-gray-50 text-gray-500 uppercase font-extrabold tracking-wider border-b border-gray-100">
                                     <tr>
                                         <th className="px-4 sm:px-6 md:px-8 py-3 sm:py-4 md:py-5">

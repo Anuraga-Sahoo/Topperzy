@@ -8,10 +8,10 @@ import {
     FaPaperPlane,
     FaFacebook,
     FaTwitter,
-    FaLinkedin,
+    FaYoutube,
     FaInstagram
 } from 'react-icons/fa';
-
+import Link from "next/link";
 
 export default function ContactClient() {
     const [formData, setFormData] = useState({
@@ -65,11 +65,11 @@ export default function ContactClient() {
     };
 
     return (
-        <div className="min-h-screen bg-gray-50 flex flex-col">
+        <div className="min-h-screen bg-gray-50 flex flex-col pb-20 md:pb-0 ">
             {/* Header Section */}
             <div className="bg-white py-10 sm:py-14 md:py-16 border-b border-gray-100">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                    <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-gray-900 mb-4 tracking-tight leading-tight"> We'd Love to{' '}
+                    <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-gray-900 mb-4 tracking-tight leading-tight"> We&apos;d Love to{' '}
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-teal-500">
                             Hear From You
                         </span>
@@ -132,12 +132,12 @@ export default function ContactClient() {
                                     </div>
                                 </div>
 
-                                <div className="flex items-start gap-3 sm:gap-4">
+                                {/* <div className="flex items-start gap-3 sm:gap-4">
                                     <div className="mt-1 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-purple-50 text-purple-600 flex items-center justify-center flex-shrink-0">
                                         <FaEnvelope size={16} />
                                     </div>
 
-                                    {/* <div>
+                                    <div>
                                         <h4 className="font-bold text-gray-900 mb-1">
                                             Email Address
                                         </h4>
@@ -147,8 +147,8 @@ export default function ContactClient() {
                                             <br />
                                             info@ekitab.com
                                         </p>
-                                    </div> */}
-                                </div>
+                                    </div>
+                                </div> */}
                             </div>
 
                             <div className="mt-8 sm:mt-10 pt-6 sm:pt-8 border-t border-gray-100">
@@ -157,21 +157,21 @@ export default function ContactClient() {
                                 </h4>
 
                                 <div className="flex flex-wrap gap-3 sm:gap-4">
-                                    <a className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gray-50 text-gray-500 flex items-center justify-center hover:bg-blue-50 hover:text-blue-600 transition-colors">
+                                    {/* <Link className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gray-50 text-gray-500 flex items-center justify-center hover:bg-blue-50 hover:text-blue-600 transition-colors">
                                         <FaFacebook size={16} />
-                                    </a>
+                                    </Link> */}
 
-                                    <a className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gray-50 text-gray-500 flex items-center justify-center hover:bg-blue-50 hover:text-blue-400 transition-colors">
+                                    {/* <Link className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gray-50 text-gray-500 flex items-center justify-center hover:bg-blue-50 hover:text-blue-400 transition-colors">
                                         <FaTwitter size={16} />
-                                    </a>
+                                    </Link> */}
 
-                                    <a className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gray-50 text-gray-500 flex items-center justify-center hover:bg-blue-50 hover:text-blue-800 transition-colors">
-                                        <FaLinkedin size={16} />
-                                    </a>
+                                    <Link href='https://www.youtube.com/@topperzy' className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gray-50 text-gray-500 flex items-center justify-center hover:bg-blue-50 hover:text-blue-800 transition-colors">
+                                        <FaYoutube size={16} />
+                                    </Link>
 
-                                    <a className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gray-50 text-gray-500 flex items-center justify-center hover:bg-pink-50 hover:text-pink-600 transition-colors">
+                                    <Link href='https://www.instagram.com/topperzy/' className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gray-50 text-gray-500 flex items-center justify-center hover:bg-pink-50 hover:text-pink-600 transition-colors">
                                         <FaInstagram size={16} />
-                                    </a>
+                                    </Link>
                                 </div>
                             </div>
                         </div>

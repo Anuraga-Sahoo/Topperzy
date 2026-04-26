@@ -70,24 +70,34 @@ export async function POST(req) {
 
       let finalStartDate = new Date();
       let finalEndDate = new Date();
+      let finalDeleteAfter = new Date();
 
       if (existingSubscription) {
           finalStartDate = existingSubscription.startDate;
           finalEndDate = new Date(existingSubscription.endDate);
           finalEndDate.setDate(finalEndDate.getDate() + plan.durationDays);
           
+          finalDeleteAfter = new Date(finalEndDate);
+          finalDeleteAfter.setHours(finalDeleteAfter.getHours() + 24);
+
           existingSubscription.endDate = finalEndDate;
+          existingSubscription.deleteAfter = finalDeleteAfter;
           existingSubscription.planId = plan._id; 
           existingSubscription.paymentId = newPayment._id;
           await existingSubscription.save();
       } else {
           finalEndDate.setDate(finalEndDate.getDate() + plan.durationDays);
+
+          finalDeleteAfter = new Date(finalEndDate);
+          finalDeleteAfter.setHours(finalDeleteAfter.getHours() + 24);
+
           await Subscription.create({
              userId: order.userId,
              planId: plan._id,
              status: 'active',
              startDate: finalStartDate,
              endDate: finalEndDate,
+             deleteAfter: finalDeleteAfter,
              paymentId: newPayment._id
           });
       }

@@ -73,27 +73,37 @@ export async function POST(req) {
 
     let finalStartDate = new Date();
     let finalEndDate = new Date();
+    let finalDeleteAfter = new Date();
 
     if (existingSubscription) {
         // Extend existing subscription
         finalStartDate = existingSubscription.startDate;
         finalEndDate = new Date(existingSubscription.endDate);
         finalEndDate.setDate(finalEndDate.getDate() + plan.durationDays);
-        
+       
+        finalDeleteAfter = new Date(finalEndDate);
+        finalDeleteAfter.setHours(finalDeleteAfter.getHours() + 24);
+
         // Update existing record rather than creating a duplicate
         existingSubscription.endDate = finalEndDate;
+        existingSubscription.deleteAfter = finalDeleteAfter;
         existingSubscription.planId = plan._id; // Upgrade/Override to matching new plan access
         existingSubscription.paymentId = newPayment._id;
         await existingSubscription.save();
     } else {
         // Create new subscription
         finalEndDate.setDate(finalEndDate.getDate() + plan.durationDays);
+
+        finalDeleteAfter = new Date(finalEndDate);
+        finalDeleteAfter.setHours(finalDeleteAfter.getHours() + 24);
+
         await Subscription.create({
            userId: session.user.id,
            planId: plan._id,
            status: 'active',
            startDate: finalStartDate,
            endDate: finalEndDate,
+           deleteAfter: finalDeleteAfter,
            paymentId: newPayment._id
         });
     }

@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import { FaGraduationCap, FaRegClock, FaChartLine, FaBookOpen, FaUserGraduate, FaQuestionCircle, FaTrophy } from "react-icons/fa";
 
+
 // Floating animation variants for standard antigravity feel
 const floatingAnimation = {
   y: ["-10px", "10px"],
@@ -28,9 +29,13 @@ const floatingAnimationDelayed = {
 export default function Home() {
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'WebSite',
+    '@type': 'EducationalOrganization',
     name: 'Topperzy',
     url: 'https://www.topperzy.com/',
+    description: "Topperzy provides mock tests, previous year question papers, analytics and practice tools for competitive exam preparation.",
+    sameAs: [
+    "https://www.topperzy.com"
+  ],
     potentialAction: {
       '@type': 'SearchAction',
       target: 'https://www.topperzy.com/exams?q={search_term_string}',
@@ -39,13 +44,12 @@ export default function Home() {
   };
 
   return (
+
     <div className="min-h-screen bg-[#f8fafc] overflow-hidden font-sans relative text-gray-800 selection:bg-teal-200 selection:text-teal-900">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-
-      
 
       {/* --- Ambient Effects & Premium Grid Background --- */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:40px_40px] -z-20"></div>
@@ -203,7 +207,7 @@ export default function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 justify-items-center">
             {[
               {
-                name: "Physic",
+                name: "Physics",
                 desc: "50+ Topics",
                 icon: <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>,
                 color: "text-blue-600",
@@ -377,12 +381,12 @@ export default function Home() {
 
       {/* Quote icon */}
       <div className="text-5xl sm:text-6xl md:text-7xl text-teal-100 absolute -top-2 right-4 sm:right-6 font-serif leading-none select-none opacity-50 group-hover:opacity-100 transition-opacity">
-        "
+        &quot;
       </div>
 
       {/* Testimonial text */}
       <p className="text-gray-700 font-medium italic mb-6 sm:mb-8 relative z-10 leading-relaxed text-base sm:text-lg">
-        "{testimonial.text}"
+        &quot;{testimonial.text}&quot;
       </p>
 
       {/* Footer */}

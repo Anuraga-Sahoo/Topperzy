@@ -69,7 +69,7 @@ export const metadata = {
 
 export default function PrivacyPolicyPage() {
     return (
-        <div className="min-h-screen bg-gray-50 flex flex-col">
+        <div className="min-h-screen bg-gray-50 flex flex-col pb-20 md:pb-0 ">
             {/* Header Section */}
             <div className="bg-white py-16 border-b border-gray-100 relative overflow-hidden">
                 <div className="absolute top-0 right-1/4 w-64 h-64 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-50"></div>
@@ -119,7 +119,7 @@ export default function PrivacyPolicyPage() {
                     <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4 border-b pb-2">4. Sharing Your Information</h2>
                     <p>We do not share your personal information with companies, organizations, or individuals outside of Topperzy except in the following cases:</p>
                     <ul className="list-disc pl-6 space-y-2 mb-6">
-                        <li><strong>With your consent:</strong> We'll share personal information outside of Topperzy when we have your consent.</li>
+                        <li><strong>With your consent:</strong> We&apos;ll share personal information outside of Topperzy when we have your consent.</li>
                         <li><strong>For external processing:</strong> We provide personal information to our affiliates or other trusted businesses or persons to process it for us, based on our instructions and in compliance with our Privacy Policy and any other appropriate confidentiality and security measures.</li>
                         <li><strong>For legal reasons:</strong> We will share personal information if we have a good-faith belief that access, use, preservation, or disclosure of the information is reasonably necessary to meet any applicable law, regulation, legal process, or enforceable governmental request.</li>
                     </ul>

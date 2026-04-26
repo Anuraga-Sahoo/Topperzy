@@ -90,7 +90,7 @@ export default function ProfilePage() {
     }
 
     return (
-        <div className="min-h-screen bg-[#f8fafc] relative overflow-hidden pb-20">
+        <div className="min-h-screen bg-[#f8fafc] relative overflow-hidden pb-20 md:pb-0 ">
             {/* Premium Background Elements */}
             <div className="absolute top-0 w-full h-[300px] bg-gradient-to-b from-teal-50/80 to-transparent -z-10"></div>
             <div className="absolute top-[-20%] left-[-10%] w-[500px] h-[500px] bg-teal-200/20 rounded-full blur-[100px] -z-10 animate-pulse"></div>

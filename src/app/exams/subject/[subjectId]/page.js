@@ -95,7 +95,7 @@ export default function SubjectPage() {
     if (!subject) return (
         <div className="flex flex-col items-center justify-center min-h-[60vh] text-center p-6">
             <h2 className="text-2xl font-black text-gray-900 mb-2">Subject not found</h2>
-            <p className="text-gray-500 mb-6">The subject you're looking for doesn't exist or was removed.</p>
+            <p className="text-gray-500 mb-6">The subject you&apos;re looking for doesn&apos;t exist or was removed.</p>
             <Link href="/exams" className="bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-all">
                 Back to Practice Tests
             </Link>
@@ -119,15 +119,66 @@ export default function SubjectPage() {
                         <FaArrowLeft /> Back to Courses
                     </Link>
 
-                    <div className="flex items-center gap-5 mt-2">
-                        <div className="w-16 h-16 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-2xl flex items-center justify-center text-white text-3xl shadow-lg shadow-teal-500/30 border border-teal-300">
-                            <FaBookOpen />
-                        </div>
-                        <div>
-                            <h1 className="text-4xl md:text-5xl font-black text-gray-900 tracking-tight">{subject.name}</h1>
-                            <p className="text-teal-600 font-bold uppercase tracking-widest text-sm mt-1">{subject.associatedChapterIds?.length || 0} Modules Available</p>
-                        </div>
-                    </div>
+                    <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-5 mt-2">
+
+  {/* Icon */}
+  <div
+    className="
+      w-10 h-10
+      sm:w-12 sm:h-12
+      md:w-14 md:h-14
+      lg:w-16 lg:h-16
+      bg-gradient-to-br from-teal-400 to-emerald-500
+      rounded-xl sm:rounded-2xl
+      flex items-center justify-center
+      text-white
+      text-lg sm:text-xl md:text-2xl lg:text-3xl
+      shadow-lg shadow-teal-500/30
+      border border-teal-300
+      shrink-0
+    "
+  >
+    <FaBookOpen />
+  </div>
+
+  {/* Text Section */}
+  <div className="min-w-0">
+
+    {/* Subject Name */}
+    <h1
+      className="
+        text-2xl
+        sm:text-3xl
+        md:text-4xl
+        lg:text-5xl
+        font-black
+        text-gray-900
+        tracking-tight
+        leading-tight
+        break-words
+      "
+    >
+      {subject.name}
+    </h1>
+
+    {/* Module Count */}
+    <p
+      className="
+        text-teal-600
+        font-bold
+        uppercase
+        tracking-widest
+        text-xs
+        sm:text-sm
+        mt-1
+      "
+    >
+      {subject.associatedChapterIds?.length || 0} Modules Available
+    </p>
+
+  </div>
+
+</div>
                 </motion.div>
 
                 <div className="space-y-6 relative z-10">
@@ -150,27 +201,102 @@ export default function SubjectPage() {
                                     className="bg-white/90 backdrop-blur-md border border-white rounded-3xl overflow-hidden shadow-xl shadow-teal-900/5 hover:border-teal-100 transition-all mb-4 group"
                                 >
                                     <div
-                                        onClick={() => handleChapterClick(chapter._id || chapter)}
-                                        className="p-5 md:p-6 flex justify-between items-center cursor-pointer hover:bg-teal-50/50 transition-colors"
-                                    >
-                                        <div className="flex items-center gap-5">
-                                            <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-teal-50 to-emerald-50 text-teal-600 flex items-center justify-center font-black text-xl border border-teal-100 group-hover:scale-110 transition-transform shadow-sm">
-                                                {chapter.name?.[0] || 'C'}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-extrabold text-xl text-gray-800 group-hover:text-teal-700 transition-colors">{chapter.name}</h3>
-                                                <span className="text-xs font-bold text-gray-400 uppercase tracking-widest mt-1 hidden sm:block">Click to view exercises</span>
-                                            </div>
-                                        </div>
-                                        <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center border border-gray-100 shadow-sm text-gray-400 group-hover:text-teal-600 group-hover:border-teal-200 transition-all">
-                                            <motion.div
-                                                animate={{ rotate: expandedChapterId === (chapter._id || chapter) ? 180 : 0 }}
-                                                transition={{ duration: 0.3 }}
-                                            >
-                                                <FaChevronDown />
-                                            </motion.div>
-                                        </div>
-                                    </div>
+  onClick={() => handleChapterClick(chapter._id || chapter)}
+  className="group p-4 sm:p-5 md:p-6 flex justify-between items-center cursor-pointer hover:bg-teal-50/50 transition-colors"
+>
+
+  {/* LEFT SIDE */}
+  <div className="flex items-center gap-3 sm:gap-4 md:gap-5 min-w-0">
+
+    {/* Chapter Icon */}
+    <div
+      className="
+        w-10 h-10
+        sm:w-12 sm:h-12
+        md:w-14 md:h-14
+        rounded-xl sm:rounded-2xl
+        bg-gradient-to-br from-teal-50 to-emerald-50
+        text-teal-600
+        flex items-center justify-center
+        font-black
+        text-base sm:text-lg md:text-xl
+        border border-teal-100
+        group-hover:scale-110
+        transition-transform
+        shadow-sm
+        shrink-0
+      "
+    >
+      {chapter.name?.[0] || "C"}
+    </div>
+
+    {/* TEXT */}
+    <div className="min-w-0">
+
+      <h3
+        className="
+          font-extrabold
+          text-base sm:text-lg md:text-xl
+          text-gray-800
+          group-hover:text-teal-700
+          transition-colors
+          truncate
+        "
+      >
+        {chapter.name}
+      </h3>
+
+      <span
+        className="
+          text-[10px]
+          sm:text-xs
+          font-bold
+          text-gray-400
+          uppercase
+          tracking-widest
+          mt-1
+          hidden sm:block
+        "
+      >
+        Click to view exercises
+      </span>
+
+    </div>
+
+  </div>
+
+  {/* RIGHT SIDE ARROW */}
+  <div
+    className="
+      w-8 h-8
+      sm:w-9 sm:h-9
+      md:w-10 md:h-10
+      rounded-full
+      bg-white
+      flex items-center justify-center
+      border border-gray-100
+      shadow-sm
+      text-gray-400
+      group-hover:text-teal-600
+      group-hover:border-teal-200
+      transition-all
+      shrink-0
+    "
+  >
+    <motion.div
+      animate={{
+        rotate:
+          expandedChapterId === (chapter._id || chapter)
+            ? 180
+            : 0,
+      }}
+      transition={{ duration: 0.3 }}
+    >
+      <FaChevronDown />
+    </motion.div>
+  </div>
+
+</div>
 
                                     {/* Quizzes List */}
                                     <AnimatePresence>
@@ -305,7 +431,7 @@ export default function SubjectPage() {
                                 <FaBookOpen size={32} />
                             </div>
                             <h2 className="text-2xl font-black text-gray-900 mb-2">No Modules Found</h2>
-                            <p className="text-gray-500 font-medium">This subject doesn't have any content yet.</p>
+                            <p className="text-gray-500 font-medium">This subject doesn&apos;t have any content yet.</p>
                         </div>
                     )}
                 </div>

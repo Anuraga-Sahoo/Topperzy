@@ -18,9 +18,15 @@ export default function Footer() {
                             Empowering students across India with premium mock tests, previous year papers, and comprehensive exam preparation tools. Master your exams today.
                         </p>
                         <div className="flex gap-4">
-                            <a href="https://www.youtube.com/@topperzy" className="text-gray-400 hover:text-white transition-colors"><FaYoutube size={20} /></a>
+                            
                             {/* <a href="#" className="text-gray-400 hover:text-white transition-colors"><FaTwitter size={20} /></a> */}
-                            <a href="https://www.instagram.com/topperzy/" className="text-gray-400 hover:text-white transition-colors"><FaInstagram size={20} /></a>
+                            <Link href="https://www.youtube.com/@topperzy" target="_blank" rel="noopener noreferrer" aria-label="Visit Topperzy YouTube channel" className="text-gray-400 hover:text-white transition-colors" >
+                                <FaYoutube size={20} />
+                            </Link>
+
+                            <Link href="https://www.instagram.com/topperzy/" target="_blank" rel="noopener noreferrer" aria-label="Visit Topperzy Instagram page" className="text-gray-400 hover:text-white transition-colors">
+                                <FaInstagram size={20} />
+                            </Link>
                             {/* <a href="#" className="text-gray-400 hover:text-white transition-colors"><FaLinkedin size={20} /></a> */}
                         </div>
                     </div>

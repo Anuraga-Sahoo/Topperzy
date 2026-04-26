@@ -69,7 +69,7 @@ export const metadata = {
 
 export default function TermsPage() {
     return (
-        <div className="min-h-screen bg-gray-50 flex flex-col">
+        <div className="min-h-screen bg-gray-50 flex flex-col pb-20  md:pb-0 ">
             {/* Header Section */}
             <div className="bg-white py-16 border-b border-gray-100 relative overflow-hidden">
                 <div className="absolute top-0 right-1/4 w-64 h-64 bg-teal-100 rounded-full mix-blend-multiply filter blur-3xl opacity-50"></div>
@@ -129,10 +129,10 @@ export default function TermsPage() {
 
                     <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4 border-b pb-2">5. Disclaimer and Limitation of Liability</h2>
                     <p>
-                        Our platform provides mock tests and academic materials for preparation purposes. However, Topperzy does not guarantee success or specific scores in actual competitive examinations. The materials on Topperzy's website are provided on an 'as is' basis. Topperzy makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property.
+                        Our platform provides mock tests and academic materials for preparation purposes. However, Topperzy does not guarantee success or specific scores in actual competitive examinations. The materials on Topperzy&apos;s website are provided on an &apos;as is&apos; basis. Topperzy makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property.
                     </p>
                     <p>
-                        In no event shall Topperzy or its suppliers be liable for any consequential damages arising out of the use or inability to use the materials on Topperzy's website.
+                        In no event shall Topperzy or its suppliers be liable for any consequential damages arising out of the use or inability to use the materials on Topperzy&apos;s website.
                     </p>
 
                     <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4 border-b pb-2">6. Governing Law</h2>

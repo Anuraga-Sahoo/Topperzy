@@ -102,7 +102,9 @@ export const metadata = {
 import Sidebar from "@/components/Sidebar";
 import Navbar from "@/components/Navbar";
 import AuthProvider from "@/components/AuthProvider";
-import Footer from "@/components/Footer";
+import FOMO from "@/components/FOMO";
+// import Fomo from "@/components/FOMO";
+
 
 // ... imports
 
@@ -110,10 +112,12 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased font-sans bg-gray-50 dark:bg-black`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased font-sans bg-gray-50 dark:bg-black `}
       >
         <AuthProvider>
-          <div className="flex flex-col min-h-screen">
+          {/*pb-20  md:pb-0 bg-[#f8fafc] */}
+          <div className="flex flex-col min-h-screen "> 
+           <FOMO/>
             <Navbar />
             <div className="flex flex-1 w-full max-w-[1920px] mx-auto">
               <Sidebar />
@@ -121,7 +125,6 @@ export default function RootLayout({ children }) {
                 {children}
               </main>
             </div>
-            {/* <Footer /> */}
           </div>
         </AuthProvider>
         <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />

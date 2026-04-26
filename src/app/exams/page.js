@@ -3,6 +3,7 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { FaBookOpen, FaArrowRight } from 'react-icons/fa';
+import OfferBannerSlider from '@/components/OfferBannerSlider';
 
 export default function ExamsPage() {
     const [classes, setClasses] = useState([]);
@@ -35,7 +36,8 @@ export default function ExamsPage() {
     );
 
     return (
-        <div className="min-h-screen bg-[#f8fafc] relative overflow-hidden">
+        <div className="min-h-screen bg-[#f8fafc] relative overflow-hidden pb-20 md:pb-0 ">
+            <OfferBannerSlider/>
             {/* Premium Header Background */}
             <div className="absolute top-0 w-full h-[400px] bg-gradient-to-b from-teal-50/80 to-transparent -z-10"></div>
             <div className="absolute top-[-20%] right-[-10%] w-[500px] h-[500px] bg-teal-300/20 rounded-full blur-[120px] -z-10 animate-pulse"></div>
@@ -47,15 +49,63 @@ export default function ExamsPage() {
                     transition={{ duration: 0.6 }}
                     className="mb-12"
                 >
-                    <div className="flex items-center gap-4 mb-4">
-                        <div className="w-14 h-14 bg-gradient-to-br from-teal-400 to-emerald-500 rounded-2xl flex items-center justify-center text-white text-2xl shadow-lg shadow-teal-500/30 border border-teal-300">
-                            <FaBookOpen />
-                        </div>
-                        <div>
-                            <h1 className="text-4xl md:text-5xl font-black text-gray-900 tracking-tight">Practice Tests</h1>
-                            <p className="text-gray-500 font-medium text-lg">Master core concepts chapter by chapter.</p>
-                        </div>
-                    </div>
+                    <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4 mb-4 md:mb-6 lg:mb-8">
+
+  {/* Icon */}
+  <div
+    className="
+      w-10 h-10
+      sm:w-12 sm:h-12
+      md:w-14 md:h-14
+      bg-gradient-to-br from-teal-400 to-emerald-500
+      rounded-xl sm:rounded-2xl
+      flex items-center justify-center
+      text-white
+      text-lg sm:text-xl md:text-2xl
+      shadow-lg shadow-teal-500/30
+      border border-teal-300
+      shrink-0
+    "
+  >
+    <FaBookOpen />
+  </div>
+
+  {/* Text Section */}
+  <div className="min-w-0">
+
+    {/* Title */}
+    <h1
+      className="
+        text-2xl
+        sm:text-3xl
+        md:text-4xl
+        lg:text-5xl
+        font-black
+        text-gray-900
+        tracking-tight
+        leading-tight
+      "
+    >
+      Practice Tests
+    </h1>
+
+    {/* Subtitle */}
+    <p
+      className="
+        text-sm
+        sm:text-base
+        md:text-lg
+        text-gray-500
+        font-medium
+        max-w-xl
+      "
+    >
+      Master core concepts chapter by chapter.
+    </p>
+
+  </div>
+
+</div>
                 </motion.div>
 
                 {classes.length > 0 ? (

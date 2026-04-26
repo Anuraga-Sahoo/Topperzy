@@ -29,6 +29,10 @@ const subscriptionSchema = new mongoose.Schema({
   paymentId: {
     type: mongoose.Schema.Types.ObjectId,
     ref: 'Payment',
+  },
+  deleteAfter: {
+    type: Date,
+    expires: 0, // MongoDB automatically deletes the document when current time >= deleteAfter
   }
 }, { timestamps: true });
 

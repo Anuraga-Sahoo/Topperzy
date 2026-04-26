@@ -173,7 +173,7 @@ export default function PricingPage() {
     }
 
     return (
-        <div className="min-h-screen bg-gray-50 py-16 px-4 sm:px-6 lg:px-8">
+        <div className="min-h-screen bg-gray-50 py-16 px-4 pb-22 md:pb-0  sm:px-6 lg:px-8">
             <div className="text-center max-w-3xl mx-auto mb-16">
                 <h1 className="text-4xl font-black text-gray-900 mb-4 tracking-tight sm:text-5xl">Simple, transparent pricing</h1>
                 <p className="text-xl text-gray-600">Unlock your true potential and access all premium content directly. No hidden fees.</p>

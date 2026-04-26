@@ -42,10 +42,10 @@ export default function SubscriptionPanel() {
 
   const { hasSubscription, subscription } = subData || {};
 
-  if (hasSubscription && subscription?.status === "expired") {
-    router.push("/pricing");
-    return null;
-  }
+  // if (hasSubscription && subscription?.status === "expired") {
+  //   router.push("/pricing");
+  //   return null;
+  // }
 
   // progress calculation (visual only)
   let progress = 0;
@@ -62,7 +62,7 @@ export default function SubscriptionPanel() {
   }
 
   return (
-    <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 py-8">
+    <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 py-8 pb-22 md:pb-0 ">
 
       {/* Back button */}
       <Link

@@ -69,7 +69,8 @@ export const metadata = {
 
 export default function RefundPolicyPage() {
     return (
-        <div className="min-h-screen bg-gray-50 py-16 px-4 sm:px-6 lg:px-8 font-sans">
+        <>
+        <div className="min-h-screen bg-gray-50 pb-22 md:pb-0 sm:px-6 lg:px-8 font-sans">
             <div className="max-w-4xl mx-auto">
                 {/* Header Section */}
                 <div className="text-center mb-16">
@@ -173,5 +174,6 @@ export default function RefundPolicyPage() {
             </div>
             <Footer/>
         </div>
+        </>
     );
 }

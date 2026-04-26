@@ -246,7 +246,7 @@ export default function ResultPage() {
     if (!processedData) return (
         <div className="flex justify-center items-center min-h-[70vh] flex-col text-center p-6">
             <h2 className="text-2xl font-bold text-gray-800 mb-2">No Result Found</h2>
-            <p className="text-gray-500 mb-6">We couldn't find your test results. Please take the test again.</p>
+            <p className="text-gray-500 mb-6">We couldn&apos;t find your test results. Please take the test again.</p>
             <Link href="/dashboard" className="px-6 py-2.5 bg-blue-600 text-white rounded-lg font-bold hover:bg-blue-700 transition">Go to Dashboard</Link>
         </div>
     );
@@ -260,7 +260,7 @@ export default function ResultPage() {
     ];
 
     return (
-        <div className="min-h-screen bg-gray-50 pb-20">
+        <div className="min-h-screen bg-gray-50 pb-20 md:pb-0 ">
             {/* Metadata Header */}
             <div className="bg-white border-b border-gray-200 pt-8 pb-6 px-4">
                 <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
