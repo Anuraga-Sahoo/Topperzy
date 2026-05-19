@@ -81,7 +81,7 @@ export default function AboutPage() {
     return (
         <div className="min-h-screen bg-gray-50 flex flex-col pb-20 md:pb-0 ">
 
-            {/* Hero Section */}
+            {/* Hero Section started*/}
             <section className="relative bg-white pt-16 sm:pt-20 md:pt-24 pb-20 sm:pb-24 md:pb-32 overflow-hidden border-b border-gray-100">
                 <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
 
