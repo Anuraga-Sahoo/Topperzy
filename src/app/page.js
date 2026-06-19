@@ -29,18 +29,24 @@ const floatingAnimationDelayed = {
 export default function Home() {
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'EducationalOrganization',
+    '@type': 'Organization',
     name: 'Topperzy',
     url: 'https://www.topperzy.com/',
     description: "Topperzy provides mock tests, previous year question papers, analytics and practice tools for competitive exam preparation.",
     sameAs: [
-    "https://www.topperzy.com"
+    "https://www.youtube.com/@topperzy",
+    "https://www.instagram.com/topperzy/"
   ],
     potentialAction: {
       '@type': 'SearchAction',
       target: 'https://www.topperzy.com/exams?q={search_term_string}',
       'query-input': 'required name=search_term_string',
     },
+    contactPoint: {
+  "@type": "ContactPoint",
+  contactType: "customer support",
+  url: "https://www.topperzy.com/contact"
+}
   };
 
   return (
