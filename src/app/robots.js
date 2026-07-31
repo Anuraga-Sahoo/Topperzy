@@ -5,12 +5,12 @@ export default function robots() {
         rules: [
             {
                 userAgent: '*',
-                allow: ['/', '/pricing', '/exams', '/test/'],
+                allow: ['/', '/pricing', '/exams', '/test/', '/blog'],
                 disallow: ['/dashboard/', '/api/', '/result/'],
             },
             {
                 userAgent: 'Googlebot',
-                allow: ['/', '/pricing', '/exams', '/test/'],
+                allow: ['/', '/pricing', '/exams', '/test/', '/blog'],
                 disallow: ['/dashboard/', '/api/', '/result/'],
             }
         ],
