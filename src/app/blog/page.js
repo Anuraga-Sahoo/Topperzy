@@ -5,7 +5,8 @@ import Blog from '@/models/Blog';
 import BlogCategory from '@/models/BlogCategory';
 import { seedBlogsIfNeeded } from '@/utils/seed';
 import { renderMathInHtml } from '@/utils/math';
-import { FaClock, FaUser, FaCalendarAlt, FaTag, FaChevronLeft, FaChevronRight } from 'react-icons/fa';
+import { FaClock, FaUser, FaCalendarAlt, FaChevronLeft, FaChevronRight } from 'react-icons/fa';
+import CategoryPills from '@/components/CategoryPills';
 
 export const revalidate = 60; // Revalidate page cache every minute
 
@@ -93,6 +94,11 @@ export default async function BlogArchivePage({ searchParams }) {
 
     // Fetch blogs and categories
     const allCategories = await BlogCategory.find().lean();
+    const serializedCategories = allCategories.map(cat => ({
+        _id: cat._id.toString(),
+        name: cat.name,
+        slug: cat.slug
+    }));
     
     const blogs = await Blog.find(query)
         .sort({ featured: -1, publishedAt: -1 })
@@ -162,54 +168,11 @@ export default async function BlogArchivePage({ searchParams }) {
                 </div>
 
                 {/* --- 2. CATEGORY PILLS & FILTERS --- */}
-                <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between border-b border-gray-200/60 pb-6">
-                    <div className="flex flex-wrap gap-2 items-center">
-                        <Link
-                            href="/blog"
-                            className={`px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 ${
-                                !categorySlug && !tagFilter
-                                    ? "bg-gradient-to-r from-teal-600 to-emerald-500 text-white shadow-md shadow-teal-500/20"
-                                    : "bg-white border border-gray-200 text-gray-600 hover:border-teal-500 hover:text-teal-600 hover:bg-teal-50/50"
-                            }`}
-                        >
-                            All Posts
-                        </Link>
-                        {allCategories.map((cat) => {
-                            const isSelected = categorySlug === cat.slug;
-                            return (
-                                <Link
-                                    key={cat._id.toString()}
-                                    href={getFilterUrl({ category: cat.slug, tag: null, page: 1 })}
-                                    className={`px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 ${
-                                        isSelected
-                                            ? "bg-gradient-to-r from-teal-600 to-emerald-500 text-white shadow-md shadow-teal-500/20"
-                                            : "bg-white border border-gray-200 text-gray-600 hover:border-teal-500 hover:text-teal-600 hover:bg-teal-50/50"
-                                    }`}
-                                >
-                                    {cat.name}
-                                </Link>
-                            );
-                        })}
-                    </div>
-
-                    {/* Active Filter Clear Tags */}
-                    {(categorySlug || tagFilter) && (
-                        <div className="flex items-center gap-2">
-                            {tagFilter && (
-                                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-teal-50 text-teal-700 text-xs font-bold rounded-lg border border-teal-100">
-                                    <FaTag className="text-[10px]" /> Tag: {tagFilter}
-                                    <Link href={getFilterUrl({ tag: null, page: 1 })} className="hover:text-red-500 ml-1 text-sm font-black">&times;</Link>
-                                </span>
-                            )}
-                            <Link
-                                href="/blog"
-                                className="text-xs font-bold text-gray-500 hover:text-teal-600 transition"
-                            >
-                                Clear filters
-                            </Link>
-                        </div>
-                    )}
-                </div>
+                <CategoryPills 
+                    categories={serializedCategories}
+                    activeCategorySlug={categorySlug}
+                    tagFilter={tagFilter}
+                />
 
                 {/* --- 3. FEATURED ARTICLE HERO --- */}
                 {featuredBlog && (
