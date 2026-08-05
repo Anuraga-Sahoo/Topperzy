@@ -40,6 +40,7 @@ export default function Footer() {
                             <li><Link href="/previous-year-papers" className="text-gray-400 hover:text-blue-400 text-sm transition-colors">Previous Year Papers</Link></li>
                             <li><Link href="/exams" className="text-gray-400 hover:text-blue-400 text-sm transition-colors">Practice Test</Link></li>
                             <li><Link href="/pricing" className="text-gray-400 hover:text-blue-400 text-sm transition-colors">Explore Pricing</Link></li>
+                            <li><Link href="/blog" className="text-gray-400 hover:text-blue-400 text-sm transition-colors">Blogs</Link></li>
                         </ul>
                     </div>
 
